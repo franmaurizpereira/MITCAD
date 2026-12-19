@@ -1,0 +1,1988 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "d1",
+      "expression": "8 mm",
+      "unit": "mm",
+      "value": 8.0,
+      "comment": "Sketch1 diameter",
+      "owner": "F1"
+    },
+    {
+      "name": "d2",
+      "expression": "10 mm",
+      "unit": "mm",
+      "value": 10.0,
+      "comment": "Sketch1 length",
+      "owner": "F1"
+    },
+    {
+      "name": "d3",
+      "expression": "14 mm",
+      "unit": "mm",
+      "value": 14.0,
+      "comment": "Sketch1 diameter",
+      "owner": "F1"
+    },
+    {
+      "name": "d4",
+      "expression": "10 mm",
+      "unit": "mm",
+      "value": 10.0,
+      "comment": "Sketch1 length",
+      "owner": "F1"
+    },
+    {
+      "name": "d5",
+      "expression": "6.999999999999996 mm",
+      "unit": "mm",
+      "value": 6.999999999999996,
+      "comment": "Sketch1 vertical_distance",
+      "owner": "F1"
+    },
+    {
+      "name": "d6",
+      "expression": "7.000000000000034 mm",
+      "unit": "mm",
+      "value": 7.000000000000034,
+      "comment": "Sketch1 vertical_distance",
+      "owner": "F1"
+    },
+    {
+      "name": "d7",
+      "expression": "15 mm",
+      "unit": "mm",
+      "value": 15.0,
+      "comment": "Sketch1 length",
+      "owner": "F1"
+    },
+    {
+      "name": "d8",
+      "expression": "10 mm",
+      "unit": "mm",
+      "value": 10.0,
+      "comment": "Sketch1 length",
+      "owner": "F1"
+    },
+    {
+      "name": "d9",
+      "expression": "12 mm",
+      "unit": "mm",
+      "value": 12.0,
+      "comment": "Sketch1 length",
+      "owner": "F1"
+    },
+    {
+      "name": "d10",
+      "expression": "38-12",
+      "unit": "mm",
+      "value": 26.0,
+      "comment": "Sketch1 distance",
+      "owner": "F1"
+    },
+    {
+      "name": "d11",
+      "expression": "25 mm",
+      "unit": "mm",
+      "value": 25.0,
+      "comment": "Sketch1 distance (driven)",
+      "owner": "F1"
+    },
+    {
+      "name": "d12",
+      "expression": "30 mm",
+      "unit": "mm",
+      "value": 30.0,
+      "comment": "Extrude1 distance",
+      "owner": "F4"
+    },
+    {
+      "name": "d13",
+      "expression": "10 mm",
+      "unit": "mm",
+      "value": 10.0,
+      "comment": "Extrude2 distance",
+      "owner": "F5"
+    },
+    {
+      "name": "d14",
+      "expression": "24 mm",
+      "unit": "mm",
+      "value": 24.0,
+      "comment": "Sketch1 distance (driven)",
+      "owner": "F1"
+    },
+    {
+      "name": "d15",
+      "expression": "17 mm",
+      "unit": "mm",
+      "value": 17.0,
+      "comment": "Sketch1 vertical_distance",
+      "owner": "F1"
+    },
+    {
+      "name": "d16",
+      "expression": "12.000000000000018 mm",
+      "unit": "mm",
+      "value": 12.000000000000018,
+      "comment": "Sketch1 vertical_distance",
+      "owner": "F1"
+    },
+    {
+      "name": "d17",
+      "expression": "5.002003084634662 mm",
+      "unit": "mm",
+      "value": 5.002003084634662,
+      "comment": "Sketch3 vertical_distance (driven)",
+      "owner": "F10"
+    },
+    {
+      "name": "d18",
+      "expression": "5 mm",
+      "unit": "mm",
+      "value": 5.0,
+      "comment": "Sketch3 horizontal_distance",
+      "owner": "F10"
+    },
+    {
+      "name": "d19",
+      "expression": "5 mm",
+      "unit": "mm",
+      "value": 5.0,
+      "comment": "Sketch3 horizontal_distance (driven)",
+      "owner": "F10"
+    },
+    {
+      "name": "d20",
+      "expression": "5 mm",
+      "unit": "mm",
+      "value": 5.0,
+      "comment": "Sketch3 distance",
+      "owner": "F10"
+    },
+    {
+      "name": "d21",
+      "expression": "14 mm",
+      "unit": "mm",
+      "value": 14.0,
+      "comment": "Sketch4 horizontal_distance",
+      "owner": "F13"
+    },
+    {
+      "name": "d22",
+      "expression": "25.99999999999998 mm",
+      "unit": "mm",
+      "value": 25.99999999999998,
+      "comment": "Sketch4 vertical_distance",
+      "owner": "F13"
+    },
+    {
+      "name": "d23",
+      "expression": "2.5 mm",
+      "unit": "mm",
+      "value": 2.5,
+      "comment": "Extrude5 distance",
+      "owner": "F16"
+    }
+  ],
+  "components": [
+    {
+      "uid": "C1",
+      "name": "Component1"
+    }
+  ],
+  "occurrences": [
+    {
+      "uid": "O1",
+      "component": "C1",
+      "parent": "C0",
+      "number": 1
+    }
+  ],
+  "active_component": "C1",
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Sketch1",
+      "component": "C1",
+      "type": "sketch",
+      "plane": "xy",
+      "entities": [
+        {
+          "id": "p5",
+          "type": "point",
+          "at": [
+            1.6442487471032887e-16,
+            17.000000000000004
+          ]
+        },
+        {
+          "id": "p6",
+          "type": "point",
+          "at": [
+            1.6116606476354292e-16,
+            7.000000000000003
+          ]
+        },
+        {
+          "id": "p7",
+          "type": "point",
+          "at": [
+            4.0,
+            17.000000000000004
+          ]
+        },
+        {
+          "id": "p8",
+          "type": "point",
+          "at": [
+            4.0,
+            7.000000000000003
+          ]
+        },
+        {
+          "id": "c1",
+          "type": "line",
+          "start": "p8",
+          "end": "p7"
+        },
+        {
+          "id": "c2",
+          "type": "arc",
+          "center": "p6",
+          "start": "p36",
+          "end": "p8"
+        },
+        {
+          "id": "c4",
+          "type": "arc",
+          "center": "p5",
+          "start": "p7",
+          "end": "p34"
+        },
+        {
+          "id": "c11",
+          "type": "line",
+          "start": "p5",
+          "end": "p6",
+          "construction": true
+        },
+        {
+          "id": "p12",
+          "type": "point",
+          "at": [
+            1.6170907517826692e-16,
+            4.24511718480456e-15
+          ],
+          "fixed": true
+        },
+        {
+          "id": "p14",
+          "type": "point",
+          "at": [
+            1.366544179588267e-16,
+            100.0
+          ],
+          "fixed": true,
+          "axis": "y"
+        },
+        {
+          "id": "c13",
+          "type": "line",
+          "start": "p12",
+          "end": "p14",
+          "construction": true,
+          "fixed": true,
+          "axis": "y"
+        },
+        {
+          "id": "p20",
+          "type": "point",
+          "at": [
+            1.6442487806138604e-16,
+            7.0000000000000036
+          ]
+        },
+        {
+          "id": "p21",
+          "type": "point",
+          "at": [
+            7.0,
+            17.000000000000004
+          ]
+        },
+        {
+          "id": "p22",
+          "type": "point",
+          "at": [
+            7.0,
+            7.000000000000037
+          ]
+        },
+        {
+          "id": "c15",
+          "type": "line",
+          "start": "p47",
+          "end": "p21"
+        },
+        {
+          "id": "c16",
+          "type": "arc",
+          "center": "p20",
+          "start": "p12",
+          "end": "p22"
+        },
+        {
+          "id": "c18",
+          "type": "arc",
+          "center": "p5",
+          "start": "p21",
+          "end": "p33"
+        },
+        {
+          "id": "c25",
+          "type": "line",
+          "start": "p5",
+          "end": "p20",
+          "construction": true
+        },
+        {
+          "id": "p27",
+          "type": "point",
+          "at": [
+            -22.0,
+            6.999999999999999
+          ]
+        },
+        {
+          "id": "p28",
+          "type": "point",
+          "at": [
+            38.0,
+            6.999999999999999
+          ]
+        },
+        {
+          "id": "c26",
+          "type": "line",
+          "start": "p27",
+          "end": "p28",
+          "construction": true
+        },
+        {
+          "id": "p30",
+          "type": "point",
+          "at": [
+            1.549443174846861e-16,
+            27.0
+          ]
+        },
+        {
+          "id": "p31",
+          "type": "point",
+          "at": [
+            1.5494431748352323e-16,
+            -4.0
+          ]
+        },
+        {
+          "id": "c29",
+          "type": "line",
+          "start": "p30",
+          "end": "p31",
+          "construction": true
+        },
+        {
+          "id": "p33",
+          "type": "point",
+          "at": [
+            1.5494431748367233e-16,
+            24.000000000000004
+          ]
+        },
+        {
+          "id": "p34",
+          "type": "point",
+          "at": [
+            1.549443174835598e-16,
+            21.000000000000004
+          ]
+        },
+        {
+          "id": "c32",
+          "type": "line",
+          "start": "p33",
+          "end": "p34"
+        },
+        {
+          "id": "p36",
+          "type": "point",
+          "at": [
+            1.609574344267029e-16,
+            3.000000000000003
+          ]
+        },
+        {
+          "id": "c35",
+          "type": "line",
+          "start": "p36",
+          "end": "p12"
+        },
+        {
+          "id": "p38",
+          "type": "point",
+          "at": [
+            15.0,
+            4.195197142548173e-15
+          ]
+        },
+        {
+          "id": "c37",
+          "type": "line",
+          "start": "p12",
+          "end": "p38",
+          "construction": true
+        },
+        {
+          "id": "p40",
+          "type": "point",
+          "at": [
+            15.0,
+            6.999999999999999
+          ]
+        },
+        {
+          "id": "c39",
+          "type": "line",
+          "start": "p38",
+          "end": "p40"
+        },
+        {
+          "id": "c41",
+          "type": "line",
+          "start": "p40",
+          "end": "p22"
+        },
+        {
+          "id": "p43",
+          "type": "point",
+          "at": [
+            25.0,
+            4.1503971199816395e-15
+          ]
+        },
+        {
+          "id": "c42",
+          "type": "line",
+          "start": "p38",
+          "end": "p43"
+        },
+        {
+          "id": "p45",
+          "type": "point",
+          "at": [
+            25.0,
+            12.000000000000004
+          ]
+        },
+        {
+          "id": "c44",
+          "type": "line",
+          "start": "p43",
+          "end": "p45"
+        },
+        {
+          "id": "p47",
+          "type": "point",
+          "at": [
+            7.0,
+            12.000000000000021
+          ]
+        },
+        {
+          "id": "c46",
+          "type": "line",
+          "start": "p45",
+          "end": "p47"
+        },
+        {
+          "id": "p49",
+          "type": "point",
+          "at": [
+            25.0,
+            38.00000000000001
+          ]
+        },
+        {
+          "id": "c48",
+          "type": "line",
+          "start": "p45",
+          "end": "p49"
+        },
+        {
+          "id": "p51",
+          "type": "point",
+          "at": [
+            1.5218830507554627e-16,
+            38.00000000000001
+          ]
+        },
+        {
+          "id": "c50",
+          "type": "line",
+          "start": "p49",
+          "end": "p51"
+        },
+        {
+          "id": "c52",
+          "type": "line",
+          "start": "p51",
+          "end": "p33"
+        },
+        {
+          "id": "c53",
+          "type": "line",
+          "start": "p34",
+          "end": "p36"
+        }
+      ],
+      "constraints": [
+        {
+          "id": "k1",
+          "type": "tangent",
+          "a": "c1",
+          "b": "c2"
+        },
+        {
+          "id": "k2",
+          "type": "tangent",
+          "a": "c1",
+          "b": "c4"
+        },
+        {
+          "id": "k5",
+          "type": "equal",
+          "a": "c2",
+          "b": "c4"
+        },
+        {
+          "id": "k8",
+          "type": "vertical",
+          "line": "c11"
+        },
+        {
+          "id": "k9",
+          "type": "coincident",
+          "point": "p6",
+          "entity": "c13"
+        },
+        {
+          "id": "k11",
+          "type": "tangent",
+          "a": "c15",
+          "b": "c18"
+        },
+        {
+          "id": "k14",
+          "type": "equal",
+          "a": "c16",
+          "b": "c18"
+        },
+        {
+          "id": "k17",
+          "type": "vertical",
+          "line": "c25"
+        },
+        {
+          "id": "k19",
+          "type": "horizontal",
+          "line": "c26"
+        },
+        {
+          "id": "k21",
+          "type": "coincident",
+          "point": "p30",
+          "entity": "c13"
+        },
+        {
+          "id": "k22",
+          "type": "vertical",
+          "line": "c29"
+        },
+        {
+          "id": "k25",
+          "type": "coincident",
+          "point": "p34",
+          "entity": "c29"
+        },
+        {
+          "id": "k27",
+          "type": "coincident",
+          "point": "p36",
+          "entity": "c13"
+        },
+        {
+          "id": "k28",
+          "type": "coincident",
+          "point": "p33",
+          "entity": "c29"
+        },
+        {
+          "id": "k30",
+          "type": "horizontal",
+          "line": "c37"
+        },
+        {
+          "id": "k32",
+          "type": "coincident",
+          "point": "p40",
+          "entity": "c26"
+        },
+        {
+          "id": "k33",
+          "type": "vertical",
+          "line": "c39"
+        },
+        {
+          "id": "k35",
+          "type": "horizontal",
+          "line": "c42"
+        },
+        {
+          "id": "k37",
+          "type": "vertical",
+          "line": "c44"
+        },
+        {
+          "id": "k38",
+          "type": "vertical",
+          "line": "c48"
+        },
+        {
+          "id": "k39",
+          "type": "coincident",
+          "point": "p51",
+          "entity": "c13"
+        },
+        {
+          "id": "k40",
+          "type": "horizontal",
+          "line": "c50"
+        }
+      ],
+      "dimensions": [
+        {
+          "id": "k6",
+          "type": "diameter",
+          "curve": "c2",
+          "value": "d1"
+        },
+        {
+          "id": "k7",
+          "type": "length",
+          "line": "c11",
+          "value": "d2"
+        },
+        {
+          "id": "k15",
+          "type": "diameter",
+          "curve": "c16",
+          "value": "d3"
+        },
+        {
+          "id": "k16",
+          "type": "length",
+          "line": "c25",
+          "value": "d4"
+        },
+        {
+          "id": "k20",
+          "type": "vertical_distance",
+          "a": "p12",
+          "b": "p27",
+          "value": "d5",
+          "text": [
+            -24.37997569507163,
+            3.742759073921175
+          ]
+        },
+        {
+          "id": "k29",
+          "type": "vertical_distance",
+          "a": "p12",
+          "b": "p22",
+          "value": "d6",
+          "text": [
+            8.402426182050268,
+            4.103711828656467
+          ]
+        },
+        {
+          "id": "k31",
+          "type": "length",
+          "line": "c37",
+          "value": "d7",
+          "text": [
+            17.547171743053234,
+            -5.8180382571376
+          ]
+        },
+        {
+          "id": "k34",
+          "type": "length",
+          "line": "c42",
+          "value": "d8"
+        },
+        {
+          "id": "k36",
+          "type": "length",
+          "line": "c44",
+          "value": "d9",
+          "text": [
+            32.48672739557999,
+            5.834638831575719
+          ]
+        },
+        {
+          "id": "k41",
+          "type": "distance",
+          "a": "p49",
+          "b": "p45",
+          "value": "d10",
+          "text": [
+            32.17298568535577,
+            20.257850663119445
+          ]
+        },
+        {
+          "id": "k42",
+          "type": "distance",
+          "a": "p49",
+          "b": "p51",
+          "driven": true,
+          "reference": "d11",
+          "text": [
+            13.49827158116263,
+            42.702577473792886
+          ]
+        },
+        {
+          "id": "k43",
+          "type": "distance",
+          "a": "p12",
+          "b": "p33",
+          "driven": true,
+          "reference": "d14",
+          "text": [
+            -13.49934601131002,
+            11.860848116002723
+          ]
+        },
+        {
+          "id": "k44",
+          "type": "vertical_distance",
+          "a": "p12",
+          "b": "p21",
+          "value": "d15",
+          "text": [
+            -18.58351719127142,
+            14.6366799784075
+          ]
+        },
+        {
+          "id": "k45",
+          "type": "vertical_distance",
+          "a": "p12",
+          "b": "p47",
+          "value": "d16",
+          "text": [
+            -22.225908484378095,
+            7.612353947651499
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": 1,
+          "kind": "slot",
+          "entities": [
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p12",
+            "p14",
+            "p20",
+            "p21",
+            "p22",
+            "p27",
+            "p28",
+            "p30",
+            "p31",
+            "p33",
+            "p34",
+            "p36",
+            "p38",
+            "p40",
+            "p43",
+            "p45",
+            "p47",
+            "c1",
+            "c2",
+            "c4",
+            "c11",
+            "c13",
+            "c15",
+            "c16",
+            "c18",
+            "c25",
+            "c26",
+            "c29",
+            "c32",
+            "c35",
+            "c37",
+            "c39",
+            "c41",
+            "c42",
+            "c44",
+            "c46"
+          ],
+          "constraints": [
+            "k1",
+            "k2",
+            "k5",
+            "k6",
+            "k7",
+            "k8",
+            "k9",
+            "k11",
+            "k14",
+            "k15",
+            "k16",
+            "k17",
+            "k19",
+            "k20",
+            "k21",
+            "k22",
+            "k25",
+            "k27",
+            "k28",
+            "k29",
+            "k30",
+            "k31",
+            "k32",
+            "k33",
+            "k34",
+            "k35",
+            "k36",
+            "k37"
+          ]
+        },
+        {
+          "id": 2,
+          "kind": "add_line",
+          "entities": [
+            "p49",
+            "p51",
+            "c48",
+            "c50",
+            "c52"
+          ],
+          "constraints": [
+            "k38",
+            "k39",
+            "k40",
+            "k41",
+            "k42"
+          ]
+        },
+        {
+          "id": 3,
+          "kind": "add_line",
+          "entities": [
+            "c53"
+          ]
+        },
+        {
+          "id": 4,
+          "kind": "add_dimension",
+          "constraints": [
+            "k43",
+            "k44",
+            "k45"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "F4",
+      "name": "Extrude1",
+      "component": "C1",
+      "type": "extrude",
+      "profiles": [
+        {
+          "sketch": "F1",
+          "region": "r{c1[c2,c4],c2[c35+c53,c1],c4[c1,c32+c53],c15[c46,c18],c16[c35,c41],c18[c15,c32+c52],c32[c18+c52,c4+c53],c35[c2+c53,c16],c39[c42,c41],c41[c39,c16],c42[c39,c44],c44[c42,c46+c48],c46[c44+c48,c15]}"
+        }
+      ],
+      "extent": {
+        "type": "distance",
+        "distance": "d12"
+      },
+      "operation": "new_body",
+      "cut_scope": {
+        "context": {
+          "component": "C1",
+          "occurrence": "O1"
+        },
+        "targets": {
+          "type": "automatic",
+          "excluded": [],
+          "excluded_bodies": []
+        },
+        "initialize_on_cut": true
+      }
+    },
+    {
+      "uid": "F5",
+      "name": "Extrude2",
+      "component": "C1",
+      "type": "extrude",
+      "profiles": [
+        {
+          "sketch": "F1",
+          "region": "r{c15[c46,c18],c18[c15,c32+c52],c46[c44+c48,c15],c48[c44+c46,c50],c50[c48,c52],c52[c50,c18+c32]}"
+        }
+      ],
+      "extent": {
+        "type": "distance",
+        "distance": "d13"
+      },
+      "operation": "join",
+      "participants": [
+        "F4.b0"
+      ],
+      "cut_scope": {
+        "context": {
+          "component": "C1",
+          "occurrence": "O1"
+        },
+        "targets": {
+          "type": "automatic",
+          "excluded": [],
+          "excluded_bodies": []
+        },
+        "initialize_on_cut": true
+      }
+    },
+    {
+      "uid": "F6",
+      "name": "Mirror1",
+      "component": "C1",
+      "type": "mirror",
+      "objects": {
+        "type": "bodies",
+        "bodies": [
+          "F4.b0"
+        ]
+      },
+      "plane": "yz",
+      "combine": true
+    },
+    {
+      "uid": "F8",
+      "name": "Sketch2",
+      "component": "C1",
+      "type": "sketch",
+      "plane": "xz",
+      "frame": {
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "y_axis": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "entities": [
+        {
+          "id": "p1",
+          "type": "point",
+          "at": [
+            -25.0,
+            0.0
+          ],
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "p2",
+          "type": "point",
+          "at": [
+            25.0,
+            0.0
+          ],
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "p3",
+          "type": "point",
+          "at": [
+            0.0,
+            0.0
+          ],
+          "fixed": true
+        },
+        {
+          "id": "p5",
+          "type": "point",
+          "at": [
+            -25.0,
+            0.0
+          ]
+        },
+        {
+          "id": "c4",
+          "type": "line",
+          "start": "p3",
+          "end": "p5"
+        },
+        {
+          "id": "p7",
+          "type": "point",
+          "at": [
+            -25.0,
+            5.0
+          ]
+        },
+        {
+          "id": "c6",
+          "type": "line",
+          "start": "p5",
+          "end": "p7"
+        },
+        {
+          "id": "p9",
+          "type": "point",
+          "at": [
+            25.0,
+            5.0100154231733125
+          ]
+        },
+        {
+          "id": "c8",
+          "type": "line",
+          "start": "p7",
+          "end": "p9"
+        },
+        {
+          "id": "p11",
+          "type": "point",
+          "at": [
+            25.0,
+            30.0
+          ],
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "c10",
+          "type": "line",
+          "start": "p2",
+          "end": "p11",
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "p13",
+          "type": "point",
+          "at": [
+            25.0,
+            0.0
+          ]
+        },
+        {
+          "id": "c12",
+          "type": "line",
+          "start": "p9",
+          "end": "p13"
+        },
+        {
+          "id": "c14",
+          "type": "line",
+          "start": "p13",
+          "end": "p3"
+        }
+      ],
+      "constraints": [
+        {
+          "id": "k1",
+          "type": "coincident",
+          "point": "p5",
+          "entity": "p1"
+        },
+        {
+          "id": "k2",
+          "type": "vertical",
+          "line": "c6"
+        },
+        {
+          "id": "k3",
+          "type": "coincident",
+          "point": "p9",
+          "entity": "c10"
+        },
+        {
+          "id": "k4",
+          "type": "coincident",
+          "point": "p13",
+          "entity": "p2"
+        }
+      ],
+      "projections": [
+        {
+          "source": "V{F4:start(r{c1[c2,c4],c2[c35+c53,c1],c4[c1,c32+c53],c15[c46,c18],c16[c35,c41],c18[c15,c32+c52],c32[c18+c52,c4+c53],c35[c2+c53,c16],c39[c42,c41],c41[c39,c16],c42[c39,c44],c44[c42,c46+c48],c46[c44+c48,c15]})|F6:inst1(F4:side(c42[c39,c44]))|F6:inst1(F4:side(c44[c42,c46+c48]))}",
+          "body": "F4.b0",
+          "entities": [
+            "p1"
+          ],
+          "by_geometry": true
+        },
+        {
+          "source": "V{F4:side(c42[c39,c44])|F4:side(c44[c42,c46+c48])|F4:start(r{c1[c2,c4],c2[c35+c53,c1],c4[c1,c32+c53],c15[c46,c18],c16[c35,c41],c18[c15,c32+c52],c32[c18+c52,c4+c53],c35[c2+c53,c16],c39[c42,c41],c41[c39,c16],c42[c39,c44],c44[c42,c46+c48],c46[c44+c48,c15]})}",
+          "body": "F4.b0",
+          "entities": [
+            "p2"
+          ],
+          "by_geometry": true
+        },
+        {
+          "source": "E{F4:side(c42[c39,c44])|F4:side(c44[c42,c46+c48])}",
+          "body": "F4.b0",
+          "entities": [
+            "p11",
+            "c10"
+          ],
+          "by_geometry": true
+        }
+      ],
+      "steps": [
+        {
+          "id": 1,
+          "kind": "add_line",
+          "entities": [
+            "p1",
+            "p2",
+            "p3",
+            "p5",
+            "p7",
+            "p9",
+            "p11",
+            "p13",
+            "c4",
+            "c6",
+            "c8",
+            "c10",
+            "c12",
+            "c14"
+          ],
+          "constraints": [
+            "k1",
+            "k2",
+            "k3",
+            "k4"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "F9",
+      "name": "Extrude3",
+      "component": "C1",
+      "type": "extrude",
+      "profiles": [
+        {
+          "sketch": "F8",
+          "region": "r{c4[c14,c6],c6[c4,c8],c8[c6,c10],c10[c14,c8],c14[c10,c4]}"
+        }
+      ],
+      "extent": {
+        "type": "to_object",
+        "object": {
+          "type": "face",
+          "body": "F4.b0",
+          "face": "F5:side(c50[c48,c52])"
+        }
+      },
+      "operation": "join",
+      "participants": [
+        "F4.b0"
+      ],
+      "cut_scope": {
+        "context": {
+          "component": "C1",
+          "occurrence": "O1"
+        },
+        "targets": {
+          "type": "automatic",
+          "excluded": [],
+          "excluded_bodies": []
+        },
+        "initialize_on_cut": true
+      }
+    },
+    {
+      "uid": "F10",
+      "name": "Sketch3",
+      "component": "C1",
+      "type": "sketch",
+      "plane": "xz",
+      "frame": {
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "y_axis": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "entities": [
+        {
+          "id": "p2",
+          "type": "point",
+          "at": [
+            -15.0,
+            5.002003084634662
+          ],
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "p3",
+          "type": "point",
+          "at": [
+            7.105427357601002e-15,
+            5.005007711586656
+          ],
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "c1",
+          "type": "line",
+          "start": "p2",
+          "end": "p3",
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "p4",
+          "type": "point",
+          "at": [
+            -25.0,
+            0.0
+          ],
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "c5",
+          "type": "line",
+          "start": "p9",
+          "end": "p10"
+        },
+        {
+          "id": "c6",
+          "type": "line",
+          "start": "p10",
+          "end": "p11"
+        },
+        {
+          "id": "c7",
+          "type": "line",
+          "start": "p11",
+          "end": "p12"
+        },
+        {
+          "id": "c8",
+          "type": "line",
+          "start": "p12",
+          "end": "p9"
+        },
+        {
+          "id": "p9",
+          "type": "point",
+          "at": [
+            -20.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "p10",
+          "type": "point",
+          "at": [
+            20.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "p11",
+          "type": "point",
+          "at": [
+            20.0,
+            2.5
+          ]
+        },
+        {
+          "id": "p12",
+          "type": "point",
+          "at": [
+            -20.0,
+            2.5
+          ]
+        },
+        {
+          "id": "p13",
+          "type": "point",
+          "at": [
+            -4.720001101323943e-17,
+            -2.400000440825137e-19
+          ]
+        },
+        {
+          "id": "c14",
+          "type": "line",
+          "start": "p9",
+          "end": "p11",
+          "construction": true
+        },
+        {
+          "id": "p15",
+          "type": "point",
+          "at": [
+            -4.720001101323943e-17,
+            -1.2000002204125685e-19
+          ],
+          "fixed": true
+        },
+        {
+          "id": "p16",
+          "type": "point",
+          "at": [
+            25.0,
+            0.0
+          ],
+          "fixed": true,
+          "reference": true
+        }
+      ],
+      "constraints": [
+        {
+          "id": "k2",
+          "type": "horizontal",
+          "line": "c5"
+        },
+        {
+          "id": "k3",
+          "type": "vertical",
+          "line": "c6"
+        },
+        {
+          "id": "k4",
+          "type": "horizontal",
+          "line": "c7"
+        },
+        {
+          "id": "k5",
+          "type": "vertical",
+          "line": "c8"
+        },
+        {
+          "id": "k6",
+          "type": "midpoint",
+          "point": "p13",
+          "curve": "c14"
+        },
+        {
+          "id": "k7",
+          "type": "coincident",
+          "point": "p13",
+          "entity": "p15"
+        }
+      ],
+      "dimensions": [
+        {
+          "id": "k1",
+          "type": "vertical_distance",
+          "a": "p4",
+          "b": "p2",
+          "driven": true,
+          "reference": "d17",
+          "text": [
+            -28.210409543226394,
+            3.091364545547843
+          ]
+        },
+        {
+          "id": "k8",
+          "type": "horizontal_distance",
+          "a": "p9",
+          "b": "p4",
+          "value": "d18",
+          "text": [
+            -16.658416659956753,
+            -4.482458603085892
+          ]
+        },
+        {
+          "id": "k9",
+          "type": "horizontal_distance",
+          "a": "p10",
+          "b": "p16",
+          "driven": true,
+          "reference": "d19",
+          "text": [
+            24.576842704826927,
+            -3.5644194335545283
+          ]
+        },
+        {
+          "id": "k10",
+          "type": "distance",
+          "a": "p9",
+          "b": "p12",
+          "value": "d20",
+          "text": [
+            -32.95361191913843,
+            2.6323449607821616
+          ]
+        }
+      ],
+      "projections": [
+        {
+          "source": "E{F4:side(c42[c39,c44])|F9:side(c8[c6,c10])#0}",
+          "body": "F4.b0",
+          "entities": [
+            "p2",
+            "p3",
+            "c1"
+          ],
+          "by_geometry": true
+        },
+        {
+          "source": "V{F4:side(c42[c39,c44])|F4:start(r{c1[c2,c4],c2[c35+c53,c1],c4[c1,c32+c53],c15[c46,c18],c16[c35,c41],c18[c15,c32+c52],c32[c18+c52,c4+c53],c35[c2+c53,c16],c39[c42,c41],c41[c39,c16],c42[c39,c44],c44[c42,c46+c48],c46[c44+c48,c15]})|F6:inst1(F4:side(c44[c42,c46+c48]))}",
+          "body": "F4.b0",
+          "entities": [
+            "p4"
+          ],
+          "by_geometry": true
+        },
+        {
+          "source": "V{F4:side(c42[c39,c44])|F4:side(c44[c42,c46+c48])|F4:start(r{c1[c2,c4],c2[c35+c53,c1],c4[c1,c32+c53],c15[c46,c18],c16[c35,c41],c18[c15,c32+c52],c32[c18+c52,c4+c53],c35[c2+c53,c16],c39[c42,c41],c41[c39,c16],c42[c39,c44],c44[c42,c46+c48],c46[c44+c48,c15]})}",
+          "body": "F4.b0",
+          "entities": [
+            "p16"
+          ],
+          "by_geometry": true
+        }
+      ],
+      "steps": [
+        {
+          "id": 1,
+          "kind": "add_dimension",
+          "entities": [
+            "p2",
+            "p3",
+            "p4",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p15",
+            "p16",
+            "c1",
+            "c5",
+            "c6",
+            "c7",
+            "c8",
+            "c14"
+          ],
+          "constraints": [
+            "k1",
+            "k2",
+            "k3",
+            "k4",
+            "k5",
+            "k6",
+            "k7",
+            "k8",
+            "k9",
+            "k10"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "F11",
+      "name": "Extrude4",
+      "component": "C1",
+      "type": "extrude",
+      "profiles": [
+        {
+          "sketch": "F10",
+          "region": "r{c5[c8,c6],c6[c5,c7],c7[c6,c8],c8[c7,c5]}"
+        }
+      ],
+      "extent": {
+        "type": "through_all",
+        "both_sides": true
+      },
+      "operation": "cut",
+      "cut_scope": {
+        "context": {
+          "component": "C1",
+          "occurrence": "O1"
+        },
+        "targets": {
+          "type": "automatic",
+          "excluded": [],
+          "excluded_bodies": []
+        }
+      }
+    },
+    {
+      "uid": "F12",
+      "name": "Plane1",
+      "component": "C1",
+      "visible": false,
+      "type": "construction_plane",
+      "definition": {
+        "type": "midplane",
+        "plane1": {
+          "body": "F4.b0",
+          "face": "F4:side(c44[c42,c46+c48])"
+        },
+        "plane2": {
+          "body": "F4.b0",
+          "face": "F6:inst1(F4:side(c44[c42,c46+c48]))"
+        }
+      }
+    },
+    {
+      "uid": "F13",
+      "name": "Sketch4",
+      "component": "C1",
+      "type": "sketch",
+      "plane": "F12",
+      "entities": [
+        {
+          "id": "p2",
+          "type": "point",
+          "at": [
+            17.000000000000004,
+            10.0
+          ],
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "p3",
+          "type": "point",
+          "at": [
+            17.000000000000004,
+            30.0
+          ],
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "c1",
+          "type": "line",
+          "start": "p2",
+          "end": "p3",
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "p5",
+          "type": "point",
+          "at": [
+            24.000000000000004,
+            30.0
+          ],
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "c4",
+          "type": "line",
+          "start": "p3",
+          "end": "p5",
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "p6",
+          "type": "point",
+          "at": [
+            38.00000000000001,
+            10.0
+          ],
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "p8",
+          "type": "point",
+          "at": [
+            38.00000000000001,
+            10.0
+          ]
+        },
+        {
+          "id": "c7",
+          "type": "line",
+          "start": "p8",
+          "end": "p14"
+        },
+        {
+          "id": "p12",
+          "type": "point",
+          "at": [
+            24.000000000000007,
+            30.0
+          ]
+        },
+        {
+          "id": "p13",
+          "type": "point",
+          "at": [
+            24.000000000000007,
+            4.0
+          ]
+        },
+        {
+          "id": "c11",
+          "type": "line",
+          "start": "p12",
+          "end": "p13",
+          "construction": true
+        },
+        {
+          "id": "p14",
+          "type": "point",
+          "at": [
+            24.000000000000007,
+            25.99999999999998
+          ]
+        },
+        {
+          "id": "p15",
+          "type": "point",
+          "at": [
+            2.0751985599908198e-15,
+            0.0
+          ],
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "p17",
+          "type": "point",
+          "at": [
+            38.00000000000001,
+            10.0
+          ]
+        },
+        {
+          "id": "p18",
+          "type": "point",
+          "at": [
+            24.000000000000004,
+            10.0
+          ]
+        },
+        {
+          "id": "c16",
+          "type": "line",
+          "start": "p17",
+          "end": "p18"
+        },
+        {
+          "id": "p20",
+          "type": "point",
+          "at": [
+            24.000000000000004,
+            10.0
+          ],
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "c19",
+          "type": "line",
+          "start": "p20",
+          "end": "p6",
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "c21",
+          "type": "line",
+          "start": "p18",
+          "end": "p14"
+        }
+      ],
+      "constraints": [
+        {
+          "id": "k1",
+          "type": "coincident",
+          "point": "p8",
+          "entity": "p6"
+        },
+        {
+          "id": "k4",
+          "type": "vertical",
+          "line": "c11"
+        },
+        {
+          "id": "k6",
+          "type": "coincident",
+          "point": "p14",
+          "entity": "c11"
+        },
+        {
+          "id": "k8",
+          "type": "coincident",
+          "point": "p17",
+          "entity": "p6"
+        },
+        {
+          "id": "k9",
+          "type": "coincident",
+          "point": "p18",
+          "entity": "p20"
+        }
+      ],
+      "dimensions": [
+        {
+          "id": "k5",
+          "type": "horizontal_distance",
+          "a": "p12",
+          "b": "p6",
+          "value": "d21",
+          "text": [
+            32.319979435768914,
+            30.289331234068072
+          ]
+        },
+        {
+          "id": "k7",
+          "type": "vertical_distance",
+          "a": "p14",
+          "b": "p15",
+          "value": "d22",
+          "text": [
+            -4.059319238266607,
+            14.749355225671014
+          ]
+        }
+      ],
+      "projections": [
+        {
+          "source": "E{F4:side(c15[c46,c18])|F4:side(c18[c15,c32+c52])}",
+          "body": "F4.b0",
+          "entities": [
+            "p2",
+            "p3",
+            "c1"
+          ],
+          "by_geometry": true
+        },
+        {
+          "source": "E{F4:end(r{c1[c2,c4],c2[c35+c53,c1],c4[c1,c32+c53],c15[c46,c18],c16[c35,c41],c18[c15,c32+c52],c32[c18+c52,c4+c53],c35[c2+c53,c16],c39[c42,c41],c41[c39,c16],c42[c39,c44],c44[c42,c46+c48],c46[c44+c48,c15]})|F4:side(c18[c15,c32+c52])}",
+          "body": "F4.b0",
+          "entities": [
+            "p5",
+            "c4"
+          ],
+          "by_geometry": true
+        },
+        {
+          "source": "E{F5:end(r{c15[c46,c18],c18[c15,c32+c52],c46[c44+c48,c15],c48[c44+c46,c50],c50[c48,c52],c52[c50,c18+c32]})|F5:side(c50[c48,c52])}",
+          "body": "F4.b0",
+          "entities": [
+            "p6"
+          ],
+          "by_geometry": true
+        },
+        {
+          "source": "E{F4:side(c42[c39,c44])|F4:start(r{c1[c2,c4],c2[c35+c53,c1],c4[c1,c32+c53],c15[c46,c18],c16[c35,c41],c18[c15,c32+c52],c32[c18+c52,c4+c53],c35[c2+c53,c16],c39[c42,c41],c41[c39,c16],c42[c39,c44],c44[c42,c46+c48],c46[c44+c48,c15]})#1}",
+          "body": "F4.b0",
+          "entities": [
+            "p15"
+          ],
+          "by_geometry": true
+        },
+        {
+          "source": "F5:end(r{c15[c46,c18],c18[c15,c32+c52],c46[c44+c48,c15],c48[c44+c46,c50],c50[c48,c52],c52[c50,c18+c32]})",
+          "body": "F4.b0",
+          "entities": [
+            "p20",
+            "c19"
+          ],
+          "by_geometry": true,
+          "section": true
+        }
+      ],
+      "steps": [
+        {
+          "id": 1,
+          "kind": "project",
+          "entities": [
+            "p2",
+            "p3",
+            "c1"
+          ]
+        },
+        {
+          "id": 2,
+          "kind": "project",
+          "entities": [
+            "p5",
+            "c4"
+          ]
+        },
+        {
+          "id": 3,
+          "kind": "project",
+          "entities": [
+            "p6"
+          ]
+        },
+        {
+          "id": 4,
+          "kind": "add_line",
+          "entities": [
+            "p8",
+            "c7"
+          ],
+          "constraints": [
+            "k1"
+          ]
+        },
+        {
+          "id": 5,
+          "kind": "trim",
+          "entities": [
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "c11"
+          ],
+          "constraints": [
+            "k4",
+            "k5",
+            "k6",
+            "k7"
+          ],
+          "changed": [
+            "c7"
+          ]
+        },
+        {
+          "id": 6,
+          "kind": "add_line",
+          "entities": [
+            "p17",
+            "p18",
+            "p20",
+            "c16",
+            "c19",
+            "c21"
+          ],
+          "constraints": [
+            "k8",
+            "k9"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "F16",
+      "name": "Extrude5",
+      "component": "C1",
+      "type": "extrude",
+      "profiles": [
+        {
+          "sketch": "F13",
+          "region": "r{c7[c16,c21],c16[c7,c21],c21[c16,c7]}"
+        }
+      ],
+      "extent": {
+        "type": "symmetric",
+        "distance": "d23"
+      },
+      "operation": "join",
+      "participants": [
+        "F4.b0"
+      ],
+      "cut_scope": {
+        "context": {
+          "component": "C1",
+          "occurrence": "O1"
+        },
+        "targets": {
+          "type": "automatic",
+          "excluded": [],
+          "excluded_bodies": []
+        },
+        "initialize_on_cut": true
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F4.b0",
+      "name": "Body1",
+      "appearance": "plastic_blue"
+    }
+  ],
+  "statistics": {
+    "created": "2026-12-10T15:02:34Z",
+    "last_saved": "2026-12-11T09:23:07Z",
+    "last_saved_by": "azrael",
+    "last_saved_with": "MitCad 0.86.0"
+  },
+  "preview": {
+    "format": "png",
+    "width": 256,
+    "height": 135,
+    "data": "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"
+  }
+}
