@@ -1,0 +1,514 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "d1",
+      "expression": "26 mm",
+      "unit": "mm",
+      "value": 26.0,
+      "comment": "Sketch1 diameter",
+      "owner": "F1"
+    },
+    {
+      "name": "d2",
+      "expression": "9 mm",
+      "unit": "mm",
+      "value": 9.0,
+      "comment": "Sketch1 diameter",
+      "owner": "F1"
+    },
+    {
+      "name": "d3",
+      "expression": "3 mm",
+      "unit": "mm",
+      "value": 3.0,
+      "comment": "Extrude1 distance",
+      "owner": "F2"
+    },
+    {
+      "name": "d4",
+      "expression": "10 mm",
+      "unit": "mm",
+      "value": 10.0,
+      "comment": "Sketch2 length",
+      "owner": "F3"
+    },
+    {
+      "name": "d5",
+      "expression": "3 mm",
+      "unit": "mm",
+      "value": 3.0,
+      "comment": "Sketch2 length",
+      "owner": "F3"
+    },
+    {
+      "name": "d6",
+      "expression": "3 mm",
+      "unit": "mm",
+      "value": 3.0,
+      "comment": "Sketch2 length (driven)",
+      "owner": "F3"
+    }
+  ],
+  "components": [
+    {
+      "uid": "C1",
+      "name": "Component1"
+    }
+  ],
+  "occurrences": [
+    {
+      "uid": "O1",
+      "component": "C1",
+      "parent": "C0",
+      "number": 1
+    }
+  ],
+  "active_component": "C1",
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Sketch1",
+      "component": "C1",
+      "type": "sketch",
+      "plane": "yz",
+      "frame": {
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "y_axis": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "entities": [
+        {
+          "id": "p1",
+          "type": "point",
+          "at": [
+            0.0,
+            0.0
+          ],
+          "fixed": true
+        },
+        {
+          "id": "c2",
+          "type": "circle",
+          "center": "p1",
+          "radius": 13.0
+        },
+        {
+          "id": "c3",
+          "type": "circle",
+          "center": "p1",
+          "radius": 4.5
+        }
+      ],
+      "dimensions": [
+        {
+          "id": "k1",
+          "type": "diameter",
+          "curve": "c2",
+          "value": "d1"
+        },
+        {
+          "id": "k2",
+          "type": "diameter",
+          "curve": "c3",
+          "value": "d2"
+        }
+      ],
+      "steps": [
+        {
+          "id": 1,
+          "kind": "circle",
+          "entities": [
+            "p1",
+            "c2"
+          ],
+          "constraints": [
+            "k1"
+          ]
+        },
+        {
+          "id": 2,
+          "kind": "circle",
+          "entities": [
+            "c3"
+          ],
+          "constraints": [
+            "k2"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "F2",
+      "name": "Extrude1",
+      "component": "C1",
+      "type": "extrude",
+      "profiles": [
+        {
+          "sketch": "F1",
+          "region": "r{c2}"
+        }
+      ],
+      "extent": {
+        "type": "symmetric",
+        "distance": "d3"
+      },
+      "operation": "new_body",
+      "cut_scope": {
+        "context": {
+          "component": "C1",
+          "occurrence": "O1"
+        },
+        "targets": {
+          "type": "explicit",
+          "included": [
+            {
+              "component": "C1",
+              "occurrence": "O1"
+            }
+          ],
+          "excluded_bodies": []
+        },
+        "initialize_on_cut": true
+      }
+    },
+    {
+      "uid": "F3",
+      "name": "Sketch2",
+      "component": "C1",
+      "type": "sketch",
+      "plane": "xz",
+      "frame": {
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "y_axis": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "entities": [
+        {
+          "id": "p2",
+          "type": "point",
+          "at": [
+            -3.0,
+            -13.0
+          ],
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "p3",
+          "type": "point",
+          "at": [
+            -3.0,
+            13.0
+          ],
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "c1",
+          "type": "line",
+          "start": "p2",
+          "end": "p3",
+          "fixed": true,
+          "reference": true
+        },
+        {
+          "id": "p4",
+          "type": "point",
+          "at": [
+            0.0,
+            0.0
+          ],
+          "fixed": true
+        },
+        {
+          "id": "p6",
+          "type": "point",
+          "at": [
+            -3.0,
+            0.0
+          ]
+        },
+        {
+          "id": "c5",
+          "type": "line",
+          "start": "p4",
+          "end": "p6"
+        },
+        {
+          "id": "p8",
+          "type": "point",
+          "at": [
+            -3.0,
+            10.0
+          ]
+        },
+        {
+          "id": "c7",
+          "type": "line",
+          "start": "p6",
+          "end": "p8"
+        },
+        {
+          "id": "p10",
+          "type": "point",
+          "at": [
+            0.0,
+            10.0
+          ]
+        },
+        {
+          "id": "c9",
+          "type": "line",
+          "start": "p8",
+          "end": "p10"
+        },
+        {
+          "id": "c11",
+          "type": "line",
+          "start": "p12",
+          "end": "p13"
+        },
+        {
+          "id": "p12",
+          "type": "point",
+          "at": [
+            0.0,
+            10.0
+          ]
+        },
+        {
+          "id": "p13",
+          "type": "point",
+          "at": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "constraints": [
+        {
+          "id": "k1",
+          "type": "midpoint",
+          "point": "p6",
+          "curve": "c1"
+        },
+        {
+          "id": "k3",
+          "type": "vertical",
+          "line": "c7"
+        },
+        {
+          "id": "k5",
+          "type": "horizontal",
+          "line": "c9"
+        },
+        {
+          "id": "k6",
+          "type": "vertical",
+          "line": "c11"
+        }
+      ],
+      "dimensions": [
+        {
+          "id": "k2",
+          "type": "length",
+          "line": "c7",
+          "value": "d4"
+        },
+        {
+          "id": "k4",
+          "type": "length",
+          "line": "c9",
+          "value": "d5"
+        },
+        {
+          "id": "k7",
+          "type": "length",
+          "line": "c9",
+          "driven": true,
+          "reference": "d6",
+          "text": [
+            -1.2809399082774942,
+            7.95329853497667
+          ]
+        }
+      ],
+      "projections": [
+        {
+          "source": "E{F2:end(r{c2})|F2:side(c2)}",
+          "body": "F2.b0",
+          "entities": [
+            "p2",
+            "p3",
+            "c1"
+          ],
+          "by_geometry": true
+        }
+      ],
+      "steps": [
+        {
+          "id": 1,
+          "kind": "project",
+          "entities": [
+            "p2",
+            "p3",
+            "c1"
+          ]
+        },
+        {
+          "id": 2,
+          "kind": "add_line",
+          "entities": [
+            "p4",
+            "p6",
+            "c5"
+          ],
+          "constraints": [
+            "k1"
+          ]
+        },
+        {
+          "id": 3,
+          "kind": "add_line",
+          "entities": [
+            "p8",
+            "c7"
+          ],
+          "constraints": [
+            "k2",
+            "k3"
+          ]
+        },
+        {
+          "id": 4,
+          "kind": "add_line",
+          "entities": [
+            "p10",
+            "c9"
+          ],
+          "constraints": [
+            "k4",
+            "k5"
+          ]
+        },
+        {
+          "id": 5,
+          "kind": "add_line",
+          "entities": [
+            "c11"
+          ]
+        },
+        {
+          "id": 6,
+          "kind": "separate_point",
+          "entities": [
+            "p12"
+          ]
+        },
+        {
+          "id": 7,
+          "kind": "separate_point",
+          "entities": [
+            "p13"
+          ]
+        },
+        {
+          "id": 8,
+          "kind": "add_constraint",
+          "constraints": [
+            "k6"
+          ]
+        },
+        {
+          "id": 9,
+          "kind": "add_dimension",
+          "constraints": [
+            "k7"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "F4",
+      "name": "Revolve1",
+      "component": "C1",
+      "type": "revolve",
+      "profiles": [
+        {
+          "sketch": "F3",
+          "region": "r{c1[c5,c9],c5[c11,c1],c9[c1,c11],c11[c9,c5]}"
+        }
+      ],
+      "axis": "x",
+      "extent": {
+        "type": "full"
+      },
+      "operation": "cut",
+      "cut_scope": {
+        "context": {
+          "component": "C1",
+          "occurrence": "O1"
+        },
+        "targets": {
+          "type": "explicit",
+          "included": [
+            {
+              "component": "C1",
+              "occurrence": "O1"
+            }
+          ],
+          "excluded_bodies": []
+        }
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F2.b0",
+      "name": "Body1",
+      "appearance": "plastic_orange"
+    }
+  ],
+  "statistics": {
+    "created": "2026-12-23T13:46:52Z",
+    "last_saved": "2026-12-23T13:53:37Z",
+    "last_saved_by": "samael",
+    "last_saved_with": "MitCad 0.95.0"
+  },
+  "preview": {
+    "format": "png",
+    "width": 256,
+    "height": 101,
+    "data": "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"
+  }
+}
